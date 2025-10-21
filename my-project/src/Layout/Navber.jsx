@@ -50,7 +50,11 @@ const Navber = () => {
                         />
                     </li>
                     <li className='text-2xl'><ImLocation /></li>
+                    <NavLink to="login">
+                    
                     <li className='text-2xl'><RiAccountCircleFill /></li>
+
+                    </NavLink>
                     <li className='text-2xl'><FaRegHeart /></li>
                     <li className='text-2xl'><BsBagFill /></li>
                     <li className='text-2xl'><BsThreeDots /></li>

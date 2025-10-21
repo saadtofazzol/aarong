@@ -11,6 +11,8 @@ import Man from './Page/Man';
 import SkinAndHair from './Page/SkinAndHair';
 import Wedding from './Page/Wedding';
 import Woman from './Page/Woman';
+import Login from './User/Login';
+import Register from './User/Register';
 
 const App = () => {
   
@@ -41,9 +43,9 @@ const App = () => {
 
      <Route path='woman' element={<Woman/>}/>
 
+     <Route path='login' element={<Login/>}/>
 
-
-
+      <Route path='register' element={<Register/>}/>
 
 
 
