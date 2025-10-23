@@ -27,25 +27,25 @@ const App = () => {
 
      <Route path='/' element={<Home/>}/>
      
-     <Route path='about' element={<About/>}/>
+     <Route path='/about' element={<About/>}/>
 
-     <Route path='autumnnsale' element={<AutumnSale/>}/>
+     <Route path='/autumnnsale' element={<AutumnSale/>}/>
      
-     <Route path='jewellery' element={<Jewellery/>}/>
+     <Route path='/jewellery' element={<Jewellery/>}/>
 
-     <Route path='kids' element={<Kids/>}/>
+     <Route path='/kids' element={<Kids/>}/>
 
-     <Route path='man' element={<Man/>}/>
+     <Route path='/man' element={<Man/>}/>
 
-     <Route path='skinandhair' element={<SkinAndHair/>}/>
+     <Route path='/skinandhair' element={<SkinAndHair/>}/>
 
-     <Route path='wedding' element={<Wedding/>}/>
+     <Route path='/wedding' element={<Wedding/>}/>
 
-     <Route path='woman' element={<Woman/>}/>
+     <Route path='/woman' element={<Woman/>}/>
 
-     <Route path='login' element={<Login/>}/>
+     <Route path='/login' element={<Login/>}/>
 
-      <Route path='register' element={<Register/>}/>
+      <Route path='/register' element={<Register/>}/>
 
 
 
